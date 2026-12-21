@@ -1,2 +1,7 @@
 # Weather-App
-A responsive weather app that shows current weather and forecast for any city using a weather API. Built with HTML, CSS and JavaScript.
+## Features
+- Search weather by city name (button or Enter key)
+- Shows temperature, humidity and wind speed
+- Weather icon changes based on the condition (clouds, clear, rain, drizzle, mist)
+- Error message for invalid city names
+- Responsive layout for tablets and phones
