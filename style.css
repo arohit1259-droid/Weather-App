@@ -112,15 +112,15 @@ font-size: 18px;
 
     .search input {
         height: 50px;
-        font-size: 16px;      /* 16px+ stops iOS zooming in on focus */
+        font-size: 16px;     
         padding: 10px 18px;
         margin-right: 10px;
-        min-width: 0;         /* lets the input shrink inside flexbox */
+        min-width: 0;         
     }
     .search button {
         width: 50px;
         height: 50px;
-        flex-shrink: 0;       /* keeps the button round */
+        flex-shrink: 0;      
     }
 
     .weather-icon {
@@ -133,7 +133,7 @@ font-size: 18px;
     .details {
         padding: 0;
         margin-top: 30px;
-        flex-direction: column;   /* stack humidity and wind */
+        flex-direction: column;   
         align-items: flex-start;
         gap: 20px;
     }
