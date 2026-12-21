@@ -31,64 +31,36 @@ async function checkWeather(city) {
 
      switch(condition) {
       case "Clouds":
-        weatherIcon.src = "./assest/clouds.png";
+        weatherIcon.src = "clouds.png";
         break;
 
      case "Clear":
-        weatherIcon.src = "./assest/clear.png";
+        weatherIcon.src = "clear.png";
         break;
 
      case "Rain":
-        weatherIcon.src = "./assest/rain.png";
+        weatherIcon.src = "rain.png";
         break;
 
      case "Drizzle":
-        weatherIcon.src = "./assest/drizzle.png";
+        weatherIcon.src = "drizzle.png";
         break;
 
     case "Mist":
     case "Haze":
     case "Fog":
-        weatherIcon.src = "./assest/mist.png";
+        weatherIcon.src = "mist.png";
         break;
 
     default:
-        weatherIcon.src = "./assest/clouds.png";
+        weatherIcon.src = "clouds.png";
 }
 
 document.querySelector(".weather").style.display ="block" 
  document.querySelector(".error").style.display = "none";
     }
 
-
-
-
-
-    //  if(data.weather[0].main == "Clouds"){
-    //         weatherIcon.src = "./assest/clouds.png";
-    //  }
-
-    //  else if(data.weather[0].main =="Clear"){
-    //       weatherIcon.src = "./assest/clear.png";
-    //  }
-
-    //   else if(data.weather[0].main =="Rain"){
-    //    weatherIcon.src = "./assest/rain.png";
-    //  }  
-    //   else if(data.weather[0].main =="Drizzle"){
-    //    weatherIcon.src = "./assest/drizzle.png";
-
-    //  } 
-     
-    //  else if(data.weather[0].main =="Mist"){
-    //    weatherIcon.src = "./assest/mist.png"
-    //  } 
-
-
 }
-//  searchBtn.addEventListener("click", () =>{
-//      checkWeather(searchBox.value);
-//  })
 searchBtn.addEventListener("click", () => {
     checkWeather(searchBox.value);
 });
